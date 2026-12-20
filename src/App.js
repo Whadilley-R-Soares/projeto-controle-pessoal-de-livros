@@ -1,25 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+import MenuSuperior from "./components/MenuSuperior";
+import InclusaoLivros from "./components/InclusaoLivros";
+import ManutencaoLivros from "./components/ManutencaoLivros";
+import ResumoLivros from "./components/ResumoLivros";
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <MenuSuperior />
+      <Routes>
+        <Route path="/" element={<InclusaoLivros />} />
+        <Route path="manut" element={<ManutencaoLivros />} />
+        <Route path="resumo" element={<ResumoLivros />} />
+      </Routes>
+    </>
   );
-}
+};
 
 export default App;
