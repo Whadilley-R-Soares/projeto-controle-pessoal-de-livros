@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/Whadilley-R-Soares.github.io/projeto-controle-pessoal-de-livros/static/css/main.84722684.css",
-    "main.js": "/Whadilley-R-Soares.github.io/projeto-controle-pessoal-de-livros/static/js/main.984d44d9.js",
-    "index.html": "/Whadilley-R-Soares.github.io/projeto-controle-pessoal-de-livros/index.html",
-    "main.84722684.css.map": "/Whadilley-R-Soares.github.io/projeto-controle-pessoal-de-livros/static/css/main.84722684.css.map",
-    "main.984d44d9.js.map": "/Whadilley-R-Soares.github.io/projeto-controle-pessoal-de-livros/static/js/main.984d44d9.js.map"
+    "main.css": "/projeto-controle-pessoal-de-livros/static/css/main.84722684.css",
+    "main.js": "/projeto-controle-pessoal-de-livros/static/js/main.984d44d9.js",
+    "index.html": "/projeto-controle-pessoal-de-livros/index.html",
+    "main.84722684.css.map": "/projeto-controle-pessoal-de-livros/static/css/main.84722684.css.map",
+    "main.984d44d9.js.map": "/projeto-controle-pessoal-de-livros/static/js/main.984d44d9.js.map"
   },
   "entrypoints": [
     "static/css/main.84722684.css",
